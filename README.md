@@ -2,6 +2,8 @@
 
 DeepCSIM is a Python library and tool for analyzing code similarity between Python files using Abstract Syntax Tree (AST) analysis. It can detect structural and semantic similarities.
 
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/deepcsim?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/deepcsim)
+![License](https://img.shields.io/pypi/l/deepcsim)
 ![Python Versions](https://img.shields.io/badge/python-3.11|3.12|3.13-brightgreen?logo=python&logoColor=white)
 
 ![Demo of DeepCSim](assets/demo_deepcsim.gif)

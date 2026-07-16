@@ -84,3 +84,13 @@ If running the server, you have access to the following endpoints:
 - `GET /` — Web interface for browsing project files and scanning directories
 - `POST /api/file-info/` — Get metadata and similar files for a specific file
 - `POST /scan-project` — Recursively scan a directory for duplicate/similar files (JSON response)
+
+
+
+## ☕ Support the Project
+
+If DeepCSIM helps you in your projects, consider supporting its continued development.
+
+Your support helps me maintain the library, improve documentation, fix bugs, and add new features.
+
+<a href="https://www.buymeacoffee.com/wahibmzali" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
